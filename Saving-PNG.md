@@ -18,11 +18,11 @@ This usage describes steps to setup the plugin and import to Kdenlive.
    It is recommended to specify an empty directory because.
 1. After your live streaming, close OBS Studio.
 1. On Terminal, go to the directory and run these commands.
-```
-curl -kLO 'https://github.com/norihiro/obs-text-pthread/raw/master/tools/list2mlt.py'
-chmod +x list2mlt.py
-./list2mlt.py list*.dat > text-pthread.mlt
-```
+   ```
+   curl -kLO 'https://github.com/norihiro/obs-text-pthread/raw/master/tools/list2mlt.py'
+   chmod +x list2mlt.py
+   ./list2mlt.py list*.dat > text-pthread.mlt
+   ```
    Note that replace `list*.dat` for the file that you want to convert.
 1. From Kdenlive, you can
    - open `text-pthread.mlt` as a project, or
