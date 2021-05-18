@@ -25,8 +25,8 @@ This usage describes steps to setup the plugin and import to Kdenlive.
    ```
    Note that replace `list*.dat` for the file that you want to convert.
 1. From Kdenlive, you can
-   - open `text-pthread.mlt` as a project, or
-   - import `text-pthread.mlt` as a clip.
+   - open `text-pthread.mlt` as a project to edit, or
+   - import `text-pthread.mlt` as a clip to overlay other scenes.
 
 ## Limitations
 
