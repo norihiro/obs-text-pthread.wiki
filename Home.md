@@ -19,6 +19,7 @@ This plugin aims to show beautiful text on OBS Studio.
   - Lower priority to draw glyphs so that other sources and encoders are not impacted
   - More frequent polling of the text file than the built-in test source
 - Automatic line-break supporting East Asian languages
+- [Saving as PNG files](Saving-PNG.md) for post production
 
 ### Markups
 
