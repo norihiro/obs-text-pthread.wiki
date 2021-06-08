@@ -13,4 +13,3 @@ See [property list](https://github.com/norihiro/obs-text-pthread/blob/master/doc
   <p align='center'><img src='images/outline-rectangle.png'/></p>
 - Sharp: The outline becomes pointed sharp at acute corner. Look at the beginning of `1` and the end of `C`.
   <p align='center'><img src='images/outline-sharp.png'/></p>
-
